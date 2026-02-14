@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>temp converter</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <script src="script.js"></script>
+    <div class="container"></div>
+    <header>
+        <div class="top">
+            <h1> TEMPRATURE CONVERTER</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="sec1">
+            
+            <br>
+            <select class="select" id="unit">
+                <option disabled selected>Select input Unit</option>
+                <option value="c">celcius</option>
+                <option value="f">farahaneit</option>
+            </select>
+            <br>
+
+
+
+
+            <input class="input" type="number" placeholder="enter your temperature" id="temp">
+            <br>
+            <button onclick="convert()" class="btn">convert</button>
+
+
+        </div>
+
+
+    </main>
+    <footer>
+        <div id="result" class="box">Result:0</div>
+         </footer>
+
+    </div>
+</body>
+
+</html>
